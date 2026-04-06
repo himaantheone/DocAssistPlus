@@ -1,0 +1,37 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.12
+
+# LangChain / LangGraph
+langchain==0.3.7
+langchain-openai==0.2.5
+langchain-community==0.3.7
+langgraph==0.2.39
+
+# Vector DB — Pinecone
+pinecone==5.0.1
+
+# Session / Cache
+redis==5.1.1
+
+# LLM / Embeddings
+openai==1.54.3
+tiktoken==0.8.0
+
+# Text processing
+unstructured==0.15.14
+python-docx==1.1.2
+pypdf==5.1.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.27.2
+structlog==24.4.0
+tenacity==9.0.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
